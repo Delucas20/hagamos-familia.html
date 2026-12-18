@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hagamos familia: guía para parejas que quieren tener hijos</title>
+<meta name="claude:search" content="Página en español para parejas que quieren tener hijos. Incluye datos de natalidad en España, una calculadora de días fértiles, una lista de preparación antes del embarazo, productos recomendados y preguntas frecuentes. Estilo de cartel azul y rosa. También se podría llamar guía de búsqueda de embarazo o web pronatalista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#16245f; --azul-2:#22338a; --rosa:#ff5c8a; --sol:#ffc93c;
+  --bg:#fff8ec; --fg:#16245f; --card:#ffffff; --linea:rgba(22,36,95,.18);
+  --display:"Bricolage Grotesque","Arial Black",Impact,sans-serif;
+  --texto:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1840;--fg:#fff8ec;--card:#1a2a70;--linea:rgba(255,248,236,.22)}
+}
+:root[data-theme="dark"]{--bg:#0f1840;--fg:#fff8ec;--card:#1a2a70;--linea:rgba(255,248,236,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--azul);scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--texto);font-size:1.1rem;line-height:1.6;background:var(--bg);color:var(--fg)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem}
+section{padding:4rem 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,5vw,3rem);line-height:1.05;margin:0 0 1.2rem;letter-spacing:-.02em}
+h3{font-family:var(--display);font-size:1.3rem;margin:0 0 .4rem}
+p{max-width:40rem;margin:0 0 1rem}
+
+header{padding:4.5rem 0 4rem;background:linear-gradient(180deg,var(--azul),var(--azul-2));color:#fff8ec}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,11vw,8rem);line-height:.92;margin:0 0 1.5rem;letter-spacing:-.03em}
+h1 .rosa{color:var(--rosa)}
+.lema{max-width:34rem;font-size:1.3rem;margin:0 0 2rem}
+.botones{display:flex;flex-wrap:wrap;gap:.8rem}
+.boton{display:inline-block;background:var(--sol);color:var(--azul);font-weight:600;text-decoration:none;padding:.9rem 1.6rem;border-radius:999px;border:0;font:inherit;font-weight:600;cursor:pointer}
+.boton:hover{background:var(--rosa);color:#fff}
+.boton.sec{background:transparent;color:inherit;border:2px solid currentColor}
+.boton.sec:hover{background:#fff8ec;color:var(--azul)}
+
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:1.5rem}
+.cifra{border-left:6px solid var(--rosa);padding:.4rem 0 .4rem 1.2rem}
+.cifra.meta{border-color:var(--sol)}
+.cifra strong{display:block;font-family:var(--display);font-size:3.4rem;line-height:1}
+
+.banda{background:var(--azul);color:#fff8ec}
+.razones ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem}
+.razones li p{margin:0}
+
+.calc{background:var(--card);border:2px solid var(--linea);border-radius:20px;padding:1.6rem;max-width:34rem}
+.calc label{display:block;font-weight:600;margin:0 0 .3rem}
+.calc input{width:100%;font:inherit;padding:.7rem .8rem;border-radius:10px;border:2px solid var(--linea);background:var(--bg);color:var(--fg);margin-bottom:1rem}
+.resultado{margin-top:1.2rem;padding:1rem 1.2rem;border-left:6px solid var(--rosa);background:var(--bg);display:none}
+.resultado.ver{display:block}
+.resultado p{margin:0 0 .5rem}
+.nota{font-size:.92rem;opacity:.85}
+
+.checklist{margin:0;padding-left:1.2rem;max-width:40rem}
+.checklist li{margin-bottom:.6rem}
+
+.productos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;margin-top:1.5rem}
+.producto{background:var(--card);border:2px solid var(--linea);border-radius:20px;padding:1.4rem;display:flex;flex-direction:column}
+.producto p{flex:1;font-size:1rem}
+.producto a.boton{text-align:center;margin-top:.5rem;font-size:1rem}
+
+details{border-bottom:1px solid var(--linea);padding:1rem 0;max-width:42rem}
+summary{cursor:pointer;font-weight:600;font-size:1.15rem}
+details p{margin:.8rem 0 0}
+
+footer{padding:2.5rem 0;font-size:.92rem;background:var(--azul);color:#fff8ec}
+footer p{max-width:none;margin-bottom:.7rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Hagamos <span class="rosa">familia.</span></h1>
+    <p class="lema">Cada vez nacen menos niños. Si tu pareja y tú lo habéis hablado alguna vez, aquí tenéis las cifras, las herramientas y la preparación para pasar de «algún día» a «este año».</p>
+    <div class="botones">
+      <a class="boton" href="#calculadora">Calcular mis días fértiles</a>
+      <a class="boton sec" href="#preparar">Cómo prepararse</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>El problema, en dos números</h2>
+    <p>Para que cada generación se reemplace hacen falta unos 2,1 hijos por mujer. España está en torno a 1,1. Con esa diferencia, los pueblos se vacían, las pensiones se tensan y las familias numerosas se vuelven una rareza.</p>
+    <div class="cifras">
+      <div class="cifra"><strong>~1,1</strong>hijos por mujer en España (cifra aproximada)</div>
+      <div class="cifra meta"><strong>2,1</strong>necesarios para el relevo generacional</div>
+    </div>
+  </div>
+</section>
+
+<section class="banda razones">
+  <div class="wrap">
+    <h2>Por qué tener hijos</h2>
+    <ul>
+      <li><h3>Un futuro con gente</h3><p>Sin nuevas generaciones no hay quien sostenga la sanidad, las pensiones ni los barrios.</p></li>
+      <li><h3>Una vida con más sentido</h3><p>Muchos padres cuentan que criar a un hijo es lo más duro y lo más importante que han hecho.</p></li>
+      <li><h3>Una casa más viva</h3><p>Hermanos, abuelos con nietos, comidas largas: la familia grande se disfruta.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="calculadora">
+  <div class="wrap">
+    <h2>Calculadora de días fértiles</h2>
+    <p>Si buscáis embarazo, saber en qué días hay más probabilidades ayuda. Es una estimación para ciclos regulares.</p>
+    <div class="calc">
+      <label for="fecha">Primer día de tu última regla</label>
+      <input type="date" id="fecha">
+      <label for="ciclo">Duración de tu ciclo (días)</label>
+      <input type="number" id="ciclo" value="28" min="21" max="40">
+      <button class="boton" type="button" id="calcular">Calcular</button>
+      <div class="resultado" id="resultado" aria-live="polite"></div>
+    </div>
+    <p class="nota" style="margin-top:1rem">Orientativo, no sustituye la consulta médica. Si llevas un año intentándolo sin éxito (seis meses si tienes más de 35 años), consulta con tu médico.</p>
+  </div>
+</section>
+
+<section class="banda" id="preparar">
+  <div class="wrap">
+    <h2>Antes de intentarlo, con cabeza</h2>
+    <p>Si decidís dejar los anticonceptivos para buscar un embarazo, hacedlo en pareja estable y bien preparados:</p>
+    <ul class="checklist">
+      <li>Haceos una revisión médica y las pruebas de infecciones de transmisión sexual los dos antes de dejar el preservativo.</li>
+      <li>Ella debe empezar con ácido fólico al menos un mes antes de la búsqueda, como recomiendan los médicos.</li>
+      <li>Dejad el tabaco y el alcohol, y consultad con vuestro médico cualquier medicación que toméis.</li>
+      <li>Informaos de las ayudas por nacimiento y de los permisos de vuestra comunidad y de vuestra empresa.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Para empezar con buen pie</h2>
+    <p>Productos que suelen usar las parejas en esta etapa. Consulta con tu médico antes de tomar cualquier suplemento.</p>
+    <div class="productos">
+      <div class="producto"><h3>Tests de ovulación</h3><p>Detectan el pico hormonal previo a la ovulación y afinan lo que te da la calculadora.</p>
+        <a class="boton" rel="sponsored noopener" target="_blank" href="https://www.amazon.es/s?k=test+de+ovulacion&amp;tag=TU-ID-DE-AFILIADO-21">Ver opciones</a></div>
+      <div class="producto"><h3>Ácido fólico y prenatales</h3><p>Los suplementos que se recomiendan desde antes de la concepción. Tu médico te dirá la dosis.</p>
+        <a class="boton" rel="sponsored noopener" target="_blank" href="https://www.amazon.es/s?k=acido+folico+embarazo&amp;tag=TU-ID-DE-AFILIADO-21">Ver opciones</a></div>
+      <div class="producto"><h3>Libros de embarazo</h3><p>Guías para vivir el embarazo mes a mes y llegar al parto sabiendo qué esperar.</p>
+        <a class="boton" rel="sponsored noopener" target="_blank" href="https://www.amazon.es/s?k=libro+embarazo&amp;tag=TU-ID-DE-AFILIADO-21">Ver opciones</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="banda">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Cuánto se tarda en quedarse embarazada?</summary><p>En parejas sanas, la mayoría lo consigue en el primer año. Cada mes de intento, la probabilidad ronda el 20 % o 25 % en mujeres jóvenes y baja con la edad.</p></details>
+    <details><summary>¿Cuándo dejo los anticonceptivos?</summary><p>Habla con tu médico. Con la píldora conviene esperar a que se regule el ciclo, y con el DIU hay que pedir cita para retirarlo.</p></details>
+    <details><summary>¿Hay ayudas por tener hijos?</summary><p>Sí: permisos de nacimiento, deducciones en el IRPF y ayudas que varían según la comunidad autónoma. Consulta en la web de tu comunidad y en la Seguridad Social.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Esta página va dirigida a parejas que desean tener hijos. Fuera de una pareja estable y con pruebas hechas, el preservativo sigue siendo la única barrera frente a las ITS.</p>
+    <p>Los enlaces de la sección de productos son de afiliado: si compras a través de ellos, esta web puede recibir una comisión sin coste extra para ti. Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+    <p>El contenido es informativo y no sustituye el consejo médico profesional.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('calcular');
+  var out=document.getElementById('resultado');
+  function fmt(d){return d.toLocaleDateString('es-ES',{day:'numeric',month:'long'});}
+  function sumar(d,n){var x=new Date(d.getTime());x.setDate(x.getDate()+n);return x;}
+  btn.addEventListener('click',function(){
+    var v=document.getElementById('fecha').value;
+    var c=parseInt(document.getElementById('ciclo').value,10);
+    if(!v||!c||c<21||c>40){
+      out.className='resultado ver';
+      out.innerHTML='<p>Indica la fecha de tu última regla y un ciclo entre 21 y 40 días.</p>';
+      return;
+    }
+    var inicio=new Date(v+'T00:00:00');
+    var proxima=sumar(inicio,c);
+    var ovulacion=sumar(proxima,-14);
+    out.className='resultado ver';
+    out.innerHTML='<p><strong>Ventana fértil:</strong> del '+fmt(sumar(ovulacion,-5))+' al '+fmt(sumar(ovulacion,1))+'.</p>'+
+      '<p><strong>Ovulación estimada:</strong> '+fmt(ovulacion)+'.</p>'+
+      '<p><strong>Próxima regla prevista:</strong> '+fmt(proxima)+'.</p>';
+  });
+})();
+</script>
+</body>
+</html>
